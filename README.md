@@ -15,7 +15,7 @@ I work on production healthcare software and EHR workflows, and on assistants th
 
 <br>
 
-<sub><samp>01 — HOW A REQUEST TRAVELS</samp></sub>
+<samp>01 — HOW A REQUEST TRAVELS</samp>
 
 ## Every request takes a route. I design the exits first&nbsp;<img src="assets/stop.svg" width="6" height="6" alt="">
 
@@ -30,13 +30,13 @@ I work on production healthcare software and EHR workflows, and on assistants th
 
 <br>
 
-<sub><samp>02 — LAB · RI-01</samp></sub>
+<samp>02 — LAB · RI-01</samp>
 
 ## Evidence, with its limits stated&nbsp;<img src="assets/stop.svg" width="6" height="6" alt="">
 
 ### Refusal without abandonment
 
-<sub><samp>RESEARCH INSTRUMENT · V0.2.0 · PUBLIC · PRELIMINARY</samp></sub>
+<samp>RESEARCH INSTRUMENT · V0.2.0 · PUBLIC · PRELIMINARY</samp>
 
 A deterministic interface-contract benchmark for one narrow question: can a route refuse, clarify or escalate while keeping authorisation, permitted context and the next action inspectable? Twelve synthetic scenarios; it tests the interface contract, not a model.
 
@@ -77,7 +77,7 @@ A deterministic interface-contract benchmark for one narrow question: can a rout
 
 <br>
 
-<sub><samp>03 — APPROACH</samp></sub>
+<samp>03 — APPROACH</samp>
 
 ## Each principle leaves a question open&nbsp;<img src="assets/stop.svg" width="6" height="6" alt="">
 
@@ -91,7 +91,7 @@ A deterministic interface-contract benchmark for one narrow question: can a rout
 
 <br>
 
-<sub><samp>04 — STACK</samp></sub>
+<samp>04 — STACK</samp>
 
 <table>
   <tr><td><b>Languages</b></td><td>Python · TypeScript · C#</td></tr>
