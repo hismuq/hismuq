@@ -1,158 +1,57 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Syed Muqeet Ahmed</h1>
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
+
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hismuq"><img src="https://www.gitskins.com/api/section/stats?username=hismuq&theme=github-dark&mode=dark" alt="hismuq's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=hismuq&theme=nightowl&hide_border=true&cache_seconds=86400" alt="hismuq's GitHub Streak" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=hismuq&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=hismuq&theme=github-dark&mode=dark" alt="Syed Muqeet Ahmed's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=hismuq&theme=github-dark&mode=dark" alt="hismuq's Activity Graph" />
+</p>
+
+## 🛠️ Languages & Tools
+
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/hero-mobile-dark.svg">
-  <source media="(prefers-color-scheme: light) and (max-width: 640px)" srcset="assets/hero-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-dark.svg" alt="Animated Hismuq identity console showing an abstract particle mark, AI and healthcare systems metadata, and a live runtime state." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=hismuq&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=hismuq&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=hismuq&theme=github-dark&mode=dark" />
 </picture>
-
-### Bounded AI for high-stakes work
-
-<samp>HEALTHCARE&nbsp;AI&nbsp;ENGINEERING</samp>
-
-[Portfolio](https://hismuq.vercel.app) &nbsp;·&nbsp; [Research](https://hismuq.vercel.app/research) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/hismuq) &nbsp;·&nbsp; [Email](mailto:hismuq@gmail.com)
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/runtime-trace-mobile-dark.svg">
-  <source media="(prefers-color-scheme: light) and (max-width: 640px)" srcset="assets/runtime-trace-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/runtime-trace-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/runtime-trace-light.svg">
-  <img src="assets/runtime-trace-dark.svg" alt="Hismuq reliability runtime trace from request through grounding, action and boundary checking to answer or escalation.">
-</picture>
-
-<sub>The reliability trace I design around. This page follows the same five steps.</sub>
-
-</div>
-
-## What I build
-<samp>01 · REQUEST · INTENT</samp>
-
-**AI systems for healthcare workflows where authorization, tools, evaluation and escalation matter as much as the model itself.**
-
-I work on production healthcare software and EHR workflows, and on assistants that have to stay inside an authorized scope. Alongside that, I run small research experiments on how clinical assistants should stop, refuse and hand off.
-
-<table>
-  <tr>
-    <td valign="top"><samp>HEALTHCARE&nbsp;AI</samp></td>
-    <td>Production healthcare software and AI-assisted workflows across EHR experiences.</td>
-  </tr>
-  <tr>
-    <td valign="top"><samp>AGENT&nbsp;SYSTEMS</samp></td>
-    <td>Assistants that combine tools, authorization boundaries and bounded outcomes.</td>
-  </tr>
-  <tr>
-    <td valign="top"><samp>RELIABILITY</samp></td>
-    <td>Evaluation, guardrails, failure handling and escalation for systems that need clear boundaries.</td>
-  </tr>
-</table>
-
-## Selected work
-<samp>02 · GROUND · EVIDENCE</samp>
-
-<table>
-  <tr>
-    <td valign="top" width="34%">
-      <b>Sparkle AI</b><br>
-      <samp>PATIENT-FACING ASSISTANT<br>BEHAVIORAL-HEALTH EHR<br>PROPRIETARY</samp>
-    </td>
-    <td valign="top">
-      Bounded booking and care-navigation workflows, with authorization bound to the signed-in patient and explicit stop and escalation paths.
-      <br><br>
-      <a href="https://hismuq.vercel.app/work/sparkle-ai">Case study →</a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="34%">
-      <b>HealthVision</b><br>
-      <samp>BEHAVIORAL-HEALTH EHR<br>FOUR ROLE-BASED PORTALS<br>PROPRIETARY</samp>
-    </td>
-    <td valign="top">
-      Production engineering where the screen, the saved record and downstream state have to agree, checked across roles, viewports and accessibility audits.
-      <br><br>
-      <a href="https://hismuq.vercel.app/work/healthvision">Case study →</a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="34%">
-      <b>Refusal Without Abandonment</b><br>
-      <samp>RESEARCH INSTRUMENT<br>PUBLIC · PRELIMINARY</samp>
-    </td>
-    <td valign="top">
-      A deterministic benchmark of how an assistant's refusal and escalation contracts keep scope, context and next action visible. 12 synthetic scenarios; tests the interface contract, not a model.
-      <br><br>
-      <a href="https://hismuq.vercel.app/lab/refusal-benchmark">Benchmark →</a> &nbsp;·&nbsp; <a href="https://hismuq.vercel.app/lab/refusal-benchmark/methods">Methods →</a>
-    </td>
-  </tr>
-</table>
-
-<sub>Some production healthcare systems I work on are proprietary, so this profile focuses on engineering patterns rather than internal implementation details.</sub>
-
-## Stack
-<samp>03 · ACT · TOOLS</samp>
-
-<table>
-  <tr>
-    <td valign="top"><samp>LANGUAGES</samp></td>
-    <td><code>Python</code> <code>TypeScript</code> <code>C#</code></td>
-  </tr>
-  <tr>
-    <td valign="top"><samp>ML&nbsp;+&nbsp;DATA</samp></td>
-    <td><code>PyTorch</code> <code>scikit-learn</code> <code>pandas</code> <code>DuckDB</code></td>
-  </tr>
-  <tr>
-    <td valign="top"><samp>PRODUCT&nbsp;+&nbsp;PLATFORM</samp></td>
-    <td><code>React</code> <code>Next.js</code> <code>ASP.NET&nbsp;Core</code> <code>Vitest</code> <code>Azure&nbsp;DevOps</code></td>
-  </tr>
-  <tr>
-    <td valign="top"><samp>DOMAIN</samp></td>
-    <td><code>EHR</code> <code>patient&nbsp;workflows</code> <code>clinical&nbsp;AI&nbsp;safety</code></td>
-  </tr>
-</table>
-
-<sub>ML tooling is from my public repositories: [MedGAN](https://github.com/hismuq/B.E-Major-Project) (synthetic medical imaging, university project) and [FlyRank ML](https://github.com/hismuq/flyrank-ml-internship) (internship coursework on anonymized search data).</sub>
-
-## Approach
-<samp>04 · CHECK · SCOPE</samp>
-
-1. **Scope before generation.** Know what the system must not answer, and who takes over when it stops.
-2. **Evidence before confidence.** Trust in healthcare software comes from tests, traces and human review, not from assertion.
-3. **Failure gets a bounded outcome.** Every stop has a designed path: a refusal, a redirect or an escalation, never a catch-all answer.
-
-### Research direction
-
-I'm interested in making healthcare AI systems more reliable under real workflow constraints. These are open research questions, not published results, and none implies clinical validation.
-
-<table>
-  <tr>
-    <td valign="top"><samp>AUTHORIZATION</samp></td>
-    <td>How do we evaluate whether a clinical assistant stays inside its authorized scope?</td>
-  </tr>
-  <tr>
-    <td valign="top"><samp>UNCERTAINTY</samp></td>
-    <td>How should retrieval, tools and guardrails interact when an agent encounters uncertainty or conflicting evidence?</td>
-  </tr>
-  <tr>
-    <td valign="top"><samp>SAFE&nbsp;FAILURE</samp></td>
-    <td>How can healthcare AI systems fail safely instead of merely producing more confident answers?</td>
-  </tr>
-</table>
-
-Working notes: [research brief](https://hismuq.vercel.app/research).
-
-## Escalation path
-<samp>05 · OUTCOME · ANSWER / ESCALATE</samp>
-
-Anything this page can't answer, escalate to a human: **[Email](mailto:hismuq@gmail.com)** &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/hismuq)
 
 <div align="center">
-<br>
-
-**Answer when you can. Escalate when you can't.**
-
-<samp>■ END OF TRACE</samp>
-
+  <!---->
 </div>
+
+<p align="center"><sub>Syed Muqeet Ahmed · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=hismuq">GitSkins</a></sub></p>
