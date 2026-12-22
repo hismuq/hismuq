@@ -12,7 +12,7 @@
 <p align="center">
   <img src="./assets/card-healthcare.svg" alt="Healthcare software" width="32%" />
   <img src="./assets/card-bounded-ai.svg" alt="Bounded AI engineering" width="32%" />
-  <img src="./assets/card-testing.svg" alt="Testing and automation" width="32%" />
+  <img src="./assets/card-testing.svg" alt="Medical Frontier AI" width="32%" />
 </p>
 
 <p align="center">
