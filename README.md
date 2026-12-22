@@ -5,7 +5,7 @@
 <h3 align="center">I build AI for healthcare that is useful, tested and clear about its limits.</h3>
 
 <p align="center">
-  My background is in healthcare software: EHR systems, AI chatbot integration and test automation.<br />
+  My background is in healthcare software: AI EHR systems, Medical Frontier AI Models and AI Quantum Medical Research.<br />
   I'm now building <b>HISMUQ</b>, my own technology brand, around one idea: bounded AI for high-stakes work.
 </p>
 
