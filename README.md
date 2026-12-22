@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Syed Muqeet Ahmed. AI developer. Founder of HISMUQ." width="100%" />
+  <img src="./assets/medical-hero.svg" alt="Syed Muqeet Ahmed. Healthcare AI. Founder of HISMUQ." width="100%" />
 </p>
 
-<h3 align="center">I build AI that is useful, tested and clear about its limits.</h3>
+<h3 align="center">I build AI for healthcare that is useful, tested and clear about its limits.</h3>
 
 <p align="center">
   My background is in healthcare software: EHR systems, AI chatbot integration and test automation.<br />
@@ -10,17 +10,21 @@
 </p>
 
 <p align="center">
-  <img src="./assets/healthcare.svg" alt="Healthcare software" width="32%" />
-  <img src="./assets/ai.svg" alt="Bounded AI engineering" width="32%" />
-  <img src="./assets/testing.svg" alt="Testing and automation" width="32%" />
+  <img src="./assets/card-healthcare.svg" alt="Healthcare software" width="32%" />
+  <img src="./assets/card-bounded-ai.svg" alt="Bounded AI engineering" width="32%" />
+  <img src="./assets/card-testing.svg" alt="Testing and automation" width="32%" />
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg" alt="Languages: JavaScript, TypeScript, Python, Java, C++, PHP. Frontend: React, Next.js, HTML5, CSS3, Tailwind, Bootstrap. Backend: Node.js, Express, .NET. Databases: MySQL, PostgreSQL, MongoDB, Redis, SQLite." width="100%" />
+  <img src="./assets/toolkit-scan.svg" alt="Languages: JavaScript, TypeScript, Python, Java, C++, PHP. Frontend: React, Next.js, HTML5, CSS3, Tailwind, Bootstrap. Backend: Node.js, Express, .NET. Databases: MySQL, PostgreSQL, MongoDB, Redis, SQLite." width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/hismuq?tab=repositories"><b>See my projects</b></a>
-  <br /><br />
-  <i>Building Dreams.</i>
+  <img src="./assets/dna-closing.svg" alt="Building Dreams." width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/hismuq?tab=repositories"><b>Projects</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://hismuq.vercel.app"><b>Website</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/hismuq"><b>LinkedIn</b></a>
 </p>
